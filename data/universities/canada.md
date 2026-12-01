@@ -1,6 +1,6 @@
 # Top Universities in Canada
 
-> **Last updated**: 2026-11-01 | **Source**: QS World University Rankings 2025 | **Country**: Canada 🇨🇦
+> **Last updated**: 2026-12-01 | **Source**: QS World University Rankings 2025 | **Country**: Canada 🇨🇦
 
 ---
 
